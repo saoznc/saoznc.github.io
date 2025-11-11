@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://saoznc.github.io/saoznc/sitemap.txt
